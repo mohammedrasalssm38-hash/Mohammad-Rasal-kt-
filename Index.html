@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Rasal K.T. | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+    flex-wrap:wrap;
+    gap:50px;
+}
+
+.profile-img{
+    width:320px;
+    height:420px;
+    border-radius:20px;
+    object-fit:cover;
+    box-shadow:0 0 30px rgba(0,255,255,.3);
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    color:#38bdf8;
+}
+
+.hero-content h2{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+.hero-content p{
+    margin-top:15px;
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:#0f172a;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+.highlight{
+    color:#38bdf8;
+}
+
+.typing{
+    border-right:3px solid #38bdf8;
+    white-space:nowrap;
+    overflow:hidden;
+}
+
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .profile-img{
+        width:280px;
+        height:370px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- Replace image path with your image -->
+    <img src="your-photo.jpg" alt="Mohammed Rasal" class="profile-img">
+
+    <div class="hero-content">
+        <h1>Mohammed Rasal K.T.</h1>
+        <h2 class="typing"></h2>
+
+        <p>
+            I am a passionate student from Othukkungal, Malappuram,
+            currently pursuing a Diploma in Electrical & Electronics Engineering
+            at SSM Polytechnic College. I also hold a Diploma in Hotel Management.
+            I am interested in technology, automotive photography,
+            graphic designing, social media content creation,
+            cinematic car editing and cooking.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+</header>
+
+<section>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            A creative and enthusiastic learner with a blend of technical,
+            hospitality and digital media skills. I enjoy creating vehicle graphics,
+            cinematic car edits and promotional designs while continuing
+            to improve my engineering knowledge and practical skills.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Education</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Higher Secondary (+2)</h3>
+            <p>GHSS Othukkungal</p>
+        </div>
+
+        <div class="card">
+            <h3>Diploma in Hotel Management</h3>
+            <p>Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>Diploma in EEE</h3>
+            <p>SSM Polytechnic College (Pursuing)</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Skills</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <ul>
+                <li>Electrical & Electronics Fundamentals</li>
+                <li>Basic Wiring</li>
+                <li>Troubleshooting</li>
+                <li>Electrical Safety</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>Graphic Design</li>
+                <li>Poster Design</li>
+                <li>Photo Editing</li>
+                <li>Social Media Content Creation</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>Cooking</li>
+                <li>Hospitality Knowledge</li>
+                <li>Communication Skills</li>
+                <li>Teamwork</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Projects & Interests</h2>
+
+    <div class="card">
+        <ul>
+            <li>Cinematic Car Editing</li>
+            <li>Automotive Photography</li>
+            <li>Vehicle Graphics & Branding</li>
+            <li>Sports-Themed Car Designs</li>
+            <li>Social Media Promotional Designs</li>
+            <li>Creative Digital Content</li>
+            <li>Cooking & Hospitality</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Family</h2>
+
+    <div class="card">
+        <p><span class="highlight">Father:</span> Mohammad Basheer (Cook)</p>
+        <p><span class="highlight">Mother:</span> Sakkira (Homemaker)</p>
+        <p><span class="highlight">Brother:</span> Mohammad Safal K.T. (Automobile Engineering Student)</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="card">
+        <p><strong>Name:</strong> Mohammed Rasal K.T.</p>
+        <p><strong>Location:</strong> Othukkungal, Malappuram, Kerala</p>
+        <p><strong>Phone:</strong> 9961707802</p>
+        <p><strong>Languages:</strong> Malayalam, English</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Mohammed Rasal K.T. | Portfolio Website
+</footer>
+
+<script>
+const texts = [
+"Electrical & Electronics Student",
+"Creative Designer",
+"Automotive Enthusiast",
+"Hotel Management Graduate",
+"Content Creator"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+
+    if(count === texts.length){
+        count = 0;
+    }
+
+    currentText = texts[count];
+    letter = currentText.slice(0, ++index);
+
+    document.querySelector(".typing").textContent = letter;
+
+    if(letter.length === currentText.length){
+        count++;
+        index = 0;
+        setTimeout(type, 1500);
+    }else{
+        setTimeout(type, 100);
+    }
+
+})();
+</script>
+
+</body>
+</html>
